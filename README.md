@@ -15,4 +15,4 @@ printf 'Hello, World! 123\n' | node main.ts
 # hELLO, wORLD! 123
 ```
 
-No dependencies; Node standard library only.
+No dependencies; Node standard library only. The entrypoint is 90 bytes.
