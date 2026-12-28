@@ -1,0 +1,1 @@
+process.stdin.on('data',d=>process.stdout.write(d.map(b=>b>64&&b<91||b>96&&b<123?b^32:b)))
